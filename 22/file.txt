@@ -1,0 +1,6 @@
+This line was written by the parent process.
+This line was written by the child process.
+This line was written by the child process.
+This line was written by the parent process.
+This line was written by the child process.
+This line was written by the parent process.

@@ -1,0 +1,7 @@
+This is a text file.
+I am writing this in order to test
+my program.
+Ensure 
+it reads
+line by
+line.
